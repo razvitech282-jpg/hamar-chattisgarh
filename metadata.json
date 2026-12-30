@@ -1,0 +1,6 @@
+{
+  "name": "Chhattisgarh – The Real Village Life",
+  "description": "A realistic 3D open-world adventure and village life simulation set across Bastar, Chitrakote Waterfall, Tirathgarh, Kanger Valley, Sirpur, Rajnandgaon, Ambagarh Chowki, Mohla, and Raipur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

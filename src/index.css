@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1c2218;
+    color: #f6efe4;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+}
+
+.font-hud-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp readability over bright sky or water without backdrop-filter */
+.hud-text-shadow {
+  text-shadow: 0 1px 3px rgba(14, 16, 11, 0.9), 0 0 10px rgba(14, 16, 11, 0.45);
+}
+
+.hud-surface {
+  background: rgba(24, 21, 16, 0.84);
+  border: 1px solid rgba(232, 206, 164, 0.24);
+  box-shadow: 0 6px 20px rgba(10, 11, 8, 0.42);
+}
+
+.hud-surface-warm {
+  background: rgba(34, 27, 20, 0.94);
+  border: 1px solid rgba(227, 189, 134, 0.34);
+  box-shadow: 0 16px 42px rgba(8, 8, 6, 0.62);
+}
+
+.hud-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.hud-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.hud-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 174, 112, 0.42);
+  border-radius: 3px;
+}
+
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #e6a84f;
+  outline-offset: 2px;
+}
